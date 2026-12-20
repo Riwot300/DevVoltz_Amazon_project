@@ -214,28 +214,170 @@ body {
 
 /* NAVIGATION BAR */
 
-.navbar {
-    background-color: #052101;
 
+.nav-wrapper {
+    position: relative;
+}
+
+.navbar {
     display: flex;
     align-items: center;
+    gap: 20px;
 
-    gap: 25px;
-    padding: 12px 22px;
+    height: 55px;
+    padding: 0 20px;
+
+    background-color: #063f32;
 }
 
-.navbar a {
+/* Hide checkbox */
+
+#menu-toggle {
+    display: none;
+}
+
+/* ALL BUTTON */
+
+.all-menu {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+    padding: 8px 10px;
+
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+/* Navigation links */
+
+.navbar > a {
     color: white;
     text-decoration: none;
-    font-size: 15px;
+
+    font-size: 17px;
     font-weight: bold;
+
+    padding: 8px;
+
+    border: 1px solid transparent;
 }
 
-.navbar a:hover {
-    border: 1px solid white;
-    padding: 5px;
+/* Navigation hover */
+
+.navbar > a:hover,
+.all-menu:hover {
+    border: 1px solid rgb(15, 26, 226);
 }
 
+
+/* ================================= */
+/* 11. SIDEBAR AND OVERLAY */
+/* ================================= */
+
+/* SIDEBAR */
+
+.sidebar {
+   position: fixed;
+
+    top: 0;
+    left: -320px;
+
+    width: 300px;
+    height: 100vh;
+
+    background-color: white;
+    color: #222;
+
+    overflow-y: auto;
+
+    z-index: 1001;
+
+    transition: left 0.3s ease;
+}
+
+/* OPEN SIDEBAR */
+
+#menu-toggle:checked ~ .sidebar {
+    left: 0;
+}
+
+/* DARK OVERLAY */
+
+.overlay {
+ position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background-color: rgba(0, 0, 0, 0.6);
+
+    display: none;
+
+    z-index: 1000;
+}
+
+/* SHOW OVERLAY */
+
+#menu-toggle:checked ~ .overlay {
+    display: block;
+}
+
+/* SIDEBAR HEADER */
+
+.sidebar-header {
+    background-color: #232f3e;
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* CLOSE BUTTON */
+
+.close-btn {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* SIDEBAR HEADINGS */
+
+.sidebar h3 {
+    padding: 15px 20px 8px;
+    font-size: 18px;
+}
+
+/* SIDEBAR LINKS */
+
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+
+    color: #333;
+    text-decoration: none;
+
+    font-size: 15px;
+}
+
+/* SIDEBAR HOVER */
+
+.sidebar a:hover {
+    background-color: #e8e8ea;
+}
+
+/* HORIZONTAL LINE */
+
+.sidebar hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+}
 
 /* HERO SECTION */
 
@@ -244,6 +386,7 @@ body {
         120deg,
         #273d75,
         #a64fba
+         
     );
 
     color: white;
