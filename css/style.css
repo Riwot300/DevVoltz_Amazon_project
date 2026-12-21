@@ -9,7 +9,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #e3e6e6;
+    background-color: #ccd9d9;
 }
 
 
@@ -381,39 +381,70 @@ body {
 
 /* HERO SECTION */
 
-.hero {
-    background: linear-gradient(
-        120deg,
-        #273d75,
-        #a64fba
-         
-    );
 
-    color: white;
-    text-align: center;
-
-    padding: 65px 20px;
-    margin: 15px;
-    border-radius: 5px;
+.shopping-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 10px 20px;
 }
 
-.hero h1 {
-    font-size: 40px;
-    margin-bottom: 15px;
+.shop-card {
+    height: 700px;
+    border-radius: 25px;
+    padding: 15px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
 }
 
-.hero p {
-    font-size: 20px;
-    margin-bottom: 25px;
+.shop-card h2 {
+    font-size: 45px;
+    font-weight: bold;
+    margin: 0;
 }
 
-.hero a {
-    background-color: #ff9900;
-    color: black;
-    padding: 12px 25px;
-    text-decoration: none;
-    border-radius: 4px;
+.shop-card p {
+    font-size: 25px;
+    margin-top: 12px;
 }
+
+/* Individual card images */
+
+.beauty {
+    background-image: url("../images/beauty-card.jpg");
+    color: rgb(13, 130, 52);
+}
+
+.kitchen {
+    background-image: url("../images/kitchen-card.jpg");
+    color: rgb(15, 137, 27);
+}
+
+.tech {
+    background-image: url("../images/tech-card.jpg");
+    color: rgb(14, 149, 50);
+}
+
+.deals {
+    background-image: url("../images/deals-card.jpg");
+    color: rgb(23, 167, 99);
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+    .shopping-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .shopping-section {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 
 /* CATEGORY SECTION */
