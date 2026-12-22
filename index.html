@@ -9,8 +9,7 @@
     <title>Amazon Shopping</title>
 
     <!-- WEBSITE FAVICON -->
-    <link rel="icon" type="image/png"
-          href="images/A.png">
+    <link rel="icon" type="image/png" href="images/A.png">
 
     <!-- EXTERNAL CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -22,210 +21,201 @@
     <!-- 1. HEADER SECTION -->
     <!-- ================================= -->
 
-    <header class="main-header">
+    <header>
 
-        <!-- AMAZON LOGO -->
-        <div class="logo">
-            <img src="images/logo.jpg" alt="Amazon Logo">
-        </div>
+        <!-- FIRST NAVIGATION BAR -->
+        <nav class="main-header">
 
-        <!-- LOCATION -->
-        <div class="location">
-
-            <div class="location-icon"></div>
-
-            <div class="location-text">
-                <p>Deliver to</p>
-                <h4>Ethiopia</h4>
+            <!-- AMAZON LOGO -->
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Amazon Logo">
             </div>
 
-        </div>
+            <!-- LOCATION -->
+            <div class="location">
 
-        <!-- SEARCH BOX -->
-        <div class="search-box">
+                <div class="location-icon"></div>
 
-            <select>
-                <option>All</option>
-                <option>Electronics</option>
-                <option>Fashion</option>
-                <option>Books</option>
-                <option>Home</option>
-                <option>Digital Music</option>
-                <option>Movies & TV</option>
-                <option>Video Games</option>
-                <option>Home & Kitchen</option>
-                <option>Prime Video</option>
-            </select>
+                <div class="location-text">
+                    <p>Deliver to</p>
+                    <h4>Ethiopia</h4>
+                </div>
 
-            <input type="text"
-                   placeholder="Search Amazon">
+            </div>
 
-            <button class="search-btn">
-                <img src="images/serch.png"
-                     alt="Search">
-            </button>
+            <!-- SEARCH BOX -->
+            <div class="search-box">
 
-        </div>
+                <select>
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Books</option>
+                    <option>Home</option>
+                    <option>Digital Music</option>
+                    <option>Movies & TV</option>
+                    <option>Video Games</option>
+                    <option>Home & Kitchen</option>
+                    <option>Prime Video</option>
+                </select>
 
-        <!-- LANGUAGE -->
-        <div class="language">
+                <input type="text" placeholder="Search Amazon">
 
-            <img src="images/us flag.jpg"
-                 alt="US Flag">
+                <button class="search-btn">
+                    <img src="images/serch.png" alt="Search">
+                </button>
 
-            <strong>EN</strong>
-            <span>▼</span>
+            </div>
 
-        </div>
+            <!-- LANGUAGE -->
+            <div class="language">
+                <img src="images/us flag.jpg" alt="US Flag">
+                <strong>EN</strong>
+                <span>▼</span>
+            </div>
 
-        <!-- ACCOUNT -->
-        <div class="account">
-            <p>Hello, sign in</p>
-            <h4>Account & Lists ▼</h4>
-        </div>
+            <!-- ACCOUNT -->
+            <div class="account">
+                <p>Hello, sign in</p>
+                <h4>Account & Lists ▼</h4>
+            </div>
 
-        <!-- ORDERS -->
-        <div class="orders">
-            <p>Returns</p>
-            <h4>& Orders</h4>
-        </div>
+            <!-- ORDERS -->
+            <div class="orders">
+                <p>Returns</p>
+                <h4>& Orders</h4>
+            </div>
 
-        <!-- CART -->
-        <div class="cart">
-            <img src="images/cart.png"
-                 alt="Shopping Cart">
-            <strong>Cart</strong>
+            <!-- CART -->
+            <div class="cart">
+                <img src="images/cart.png" alt="Shopping Cart">
+                <strong>Cart</strong>
+            </div>
+
+        </nav>
+
+
+        <!-- SECOND NAVIGATION BAR AND SIDEBAR -->
+
+        <div class="nav-wrapper">
+
+            <!-- SIDEBAR CHECKBOX CONTROL -->
+            <input type="checkbox" id="menu-toggle">
+
+            <!-- SECOND NAVIGATION BAR -->
+            <nav class="navbar">
+
+                <label for="menu-toggle" class="all-menu">
+                    ☰ All
+                </label>
+
+                <a href="#">Prime Video</a>
+                <a href="#">Customer Service</a>
+                <a href="#">Today's Deals</a>
+                <a href="#">Registry</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">Sell</a>
+
+            </nav>
+
+
+            <!-- DARK BACKGROUND OVERLAY -->
+            <label for="menu-toggle" class="overlay"></label>
+
+
+            <!-- LEFT SIDEBAR -->
+            <aside class="sidebar">
+
+                <!-- SIDEBAR HEADER -->
+                <div class="sidebar-header">
+
+                    <h2>Hello, Sign in</h2>
+
+                    <label for="menu-toggle" class="close-btn">
+                        ✕
+                    </label>
+
+                </div>
+
+
+                <!-- DIGITAL CONTENT -->
+                <h3>Digital Content & Devices</h3>
+
+                <a href="#">Prime Video</a>
+                <a href="#">Amazon Music</a>
+                <a href="#">Kindle E-readers</a>
+                <a href="#">Amazon Appstore</a>
+
+                <hr>
+
+
+                <!-- SHOPPING DEPARTMENT -->
+                <h3>Shop by Department</h3>
+
+                <a href="#">Electronics</a>
+                <a href="#">Computers</a>
+                <a href="#">Smart Home</a>
+                <a href="#">Arts & Crafts</a>
+                <a href="#">Fashion</a>
+                <a href="#">Books</a>
+
+                <hr>
+
+
+                <!-- PROGRAMS -->
+                <h3>Programs & Features</h3>
+
+                <a href="#">Gift Cards</a>
+                <a href="#">Today's Deals</a>
+                <a href="#">Customer Service</a>
+
+                <hr>
+
+
+                <!-- HELP AND SETTINGS -->
+                <h3>Help & Settings</h3>
+
+                <a href="#">Your Account</a>
+                <a href="#">Language: English</a>
+                <a href="#">Country: Ethiopia</a>
+
+            </aside>
+
         </div>
 
     </header>
 
 
     <!-- ================================= -->
-    <!-- 2. NAVIGATION + SIDEBAR SECTION -->
-    <!-- ================================= -->
-<div class="nav-wrapper">
-    
-
-        <!-- SIDEBAR CHECKBOX CONTROL -->
-        <input type="checkbox" id="menu-toggle">
-
-        <!-- NAVIGATION BAR -->
-        <nav class="navbar">
-
-            <!-- ONLY ONE ALL BUTTON -->
-            <label for="menu-toggle" class="all-menu">
-                ☰ All
-            </label>
-
-            <a href="#">Prime Video</a>
-            <a href="#">Customer Service</a>
-            <a href="#">Today's Deals</a>
-            <a href="#">Registry</a>
-            <a href="#">Gift Cards</a>
-            <a href="#">Sell</a>
-
-        </nav>
-
-
-        <!-- DARK BACKGROUND OVERLAY -->
-        <label for="menu-toggle"
-               class="overlay"></label>
-
-
-        <!-- LEFT SIDEBAR -->
-        <aside class="sidebar">
-
-            <!-- SIDEBAR HEADER -->
-            <div class="sidebar-header">
-
-                <h2>Hello, Sign in</h2>
-
-                <label for="menu-toggle"
-                       class="close-btn">
-                    ✕
-                </label>
-
-            </div>
-
-
-            <!-- DIGITAL CONTENT -->
-            <h3>Digital Content & Devices</h3>
-
-            <a href="#">Prime Video</a>
-            <a href="#">Amazon Music</a>
-            <a href="#">Kindle E-readers</a>
-            <a href="#">Amazon Appstore</a>
-
-            <hr>
-
-
-            <!-- SHOPPING DEPARTMENT -->
-            <h3>Shop by Department</h3>
-
-            <a href="#">Electronics</a>
-            <a href="#">Computers</a>
-            <a href="#">Smart Home</a>
-            <a href="#">Arts & Crafts</a>
-            <a href="#">Fashion</a>
-            <a href="#">Books</a>
-
-            <hr>
-
-
-            <!-- PROGRAMS -->
-            <h3>Programs & Features</h3>
-
-            <a href="#">Gift Cards</a>
-            <a href="#">Today's Deals</a>
-            <a href="#">Customer Service</a>
-
-            <hr>
-
-
-            <!-- HELP AND SETTINGS -->
-            <h3>Help & Settings</h3>
-
-            <a href="#">Your Account</a>
-            <a href="#">Language: English</a>
-            <a href="#">Country: Ethiopia</a>
-
-        </aside>
-
-    </div>
-
-
-    <!-- ================================= -->
-    <!-- 3. MAIN CONTENT SECTION -->
+    <!-- 2. MAIN CONTENT SECTION -->
     <!-- ================================= -->
 
     <main>
 
-        <!-- HERO SECTION -->
-        
-<section class="shopping-section">
+        <!-- SHOPPING BANNER SECTION -->
+        <section class="shopping-section">
 
-    <div class="shop-card beauty">
-        <h2>Shop all<br>beauty & care</h2>
-        <p> and others</p>
-    </div>
+            <div class="shop-card beauty">
+                <h2>Shop all<br>beauty & care</h2>
+                <p>and others</p>
+            </div>
 
-    <div class="shop-card kitchen">
-        <h2>Kitchen needs</h2>
-        <p>Shop by category</p>
-    </div>
+            <div class="shop-card kitchen">
+                <h2>Kitchen needs</h2>
+                <p>Shop by category</p>
+            </div>
 
-    <div class="shop-card tech">
-        <h2>Tech must-haves</h2>
-        <p>Shop electronics</p>
-    </div>
+            <div class="shop-card tech">
+                <h2>Tech must-haves</h2>
+                <p>Shop electronics</p>
+            </div>
 
-    <div class="shop-card deals">
-        <h2>Up to 35%<br>off beauty</h2>
-        <p>Shop end of year deals</p>
-    </div>
+            <div class="shop-card deals">
+                <h2>Up to 35%<br>off beauty</h2>
+                <p>Shop end of year deals</p>
+            </div>
 
-</section>
-
+        </section>
 
 
         <!-- SHOPPING CATEGORIES -->
@@ -237,8 +227,7 @@
                 <h2>T-shirt needs</h2>
                 <p>Shop by category</p>
 
-                <img src="images/T-shirt.jpg"
-                     alt="T-shirt">
+                <img src="images/T-shirt.jpg" alt="T-shirt">
 
                 <a href="#">Explore more</a>
 
@@ -251,8 +240,7 @@
                 <h2>Shop all beauty & sprite</h2>
                 <p>Sweet sprite</p>
 
-                <img src="images/beauty.jpg"
-                     alt="Beauty products">
+                <img src="images/beauty.jpg" alt="Beauty products">
 
                 <a href="#">Explore more</a>
 
@@ -265,8 +253,7 @@
                 <h2>Tech must-haves</h2>
                 <p>Shop electronics</p>
 
-                <img src="images/electronics.jpg"
-                     alt="Electronics">
+                <img src="images/electronics.jpg" alt="Electronics">
 
                 <a href="#">Explore more</a>
 
@@ -279,8 +266,7 @@
                 <h2>Fashion deals</h2>
                 <p>Discover new styles</p>
 
-                <img src="images/fashion.jpg"
-                     alt="Fashion products">
+                <img src="images/fashion.jpg" alt="Fashion products">
 
                 <a href="#">Explore more</a>
 
@@ -292,7 +278,7 @@
 
 
     <!-- ================================= -->
-    <!-- 4. FOOTER SECTION -->
+    <!-- 3. FOOTER SECTION -->
     <!-- ================================= -->
 
     <footer class="footer">
@@ -345,8 +331,7 @@
         <!-- FOOTER BOTTOM -->
         <div class="footer-bottom">
 
-            <img src="images/Amazon Icon.jpg"
-                 alt="Amazon Icon">
+            <img src="images/Amazon Icon.jpg" alt="Amazon Icon">
 
             <p>&copy; 2026 Amazon Aemro Project</p>
 
